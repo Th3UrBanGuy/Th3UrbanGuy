@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="306" viewBox="0 0 900 306" role="img">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#35c4b5"><animate attributeName="stop-color" values="#35c4b5;#00d3d0;#32726c;#35c4b5" dur="8s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#00d3d0"><animate attributeName="stop-color" values="#00d3d0;#32726c;#35c4b5;#00d3d0" dur="8s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#35c4b5" stop-opacity=".16"/><stop offset="1" stop-color="#00d3d0" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="900" height="306" rx="18" fill="#0b1514"/>
+<rect x="1" y="1" width="898" height="304" rx="17" fill="none" stroke="#1e3a36"/>
+<circle cx="49" cy="47" r="5" fill="#35c4b5"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="64" y="52" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" letter-spacing="3" fill="#35c4b5">NUMBERS</text>
+<text x="44" y="90" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8f4f1">Verified, not vibes</text><rect x="44" y="118" width="188" height="150" rx="14" fill="#0f1f1d" stroke="#1e3a36"/>
+<text x="138" y="182" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="url(#g)">0.837</text>
+<text x="138" y="214" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e8f4f1">ML classifier accuracy</text>
+<text x="138" y="238" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12.5" fill="#9db8b2">live, verified</text><rect x="252" y="118" width="188" height="150" rx="14" fill="#0f1f1d" stroke="#1e3a36"/>
+<text x="346" y="182" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="url(#g)">17,538</text>
+<text x="346" y="214" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e8f4f1">training rows</text>
+<text x="346" y="238" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12.5" fill="#9db8b2">Banglish + Chatgaiya</text><rect x="460" y="118" width="188" height="150" rx="14" fill="#0f1f1d" stroke="#1e3a36"/>
+<text x="554" y="182" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="url(#g)">42</text>
+<text x="554" y="214" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e8f4f1">public repos</text>
+<text x="554" y="238" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12.5" fill="#9db8b2">as of Sep 2026</text><rect x="668" y="118" width="188" height="150" rx="14" fill="#0f1f1d" stroke="#1e3a36"/>
+<text x="762" y="182" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="url(#g)">6</text>
+<text x="762" y="214" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e8f4f1">product modules shipped</text>
+<text x="762" y="238" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12.5" fill="#9db8b2">in a single day, live</text></svg>
