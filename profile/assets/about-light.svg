@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="392" viewBox="0 0 900 392" role="img">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#32726c"><animate attributeName="stop-color" values="#32726c;#35c4b5;#1c6e5e;#32726c" dur="8s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#35c4b5"><animate attributeName="stop-color" values="#35c4b5;#1c6e5e;#32726c;#35c4b5" dur="8s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#32726c" stop-opacity=".16"/><stop offset="1" stop-color="#35c4b5" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="900" height="392" rx="18" fill="#f4faf8"/>
+<rect x="1" y="1" width="898" height="390" rx="17" fill="none" stroke="#cfe4de"/>
+<circle cx="49" cy="47" r="5" fill="#32726c"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="64" y="52" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" letter-spacing="3" fill="#32726c">ABOUT</text>
+<text x="44" y="90" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#0e2a26">Short version</text><rect x="44" y="118" width="396" height="112" rx="14" fill="#ffffff" stroke="#cfe4de"/>
+<rect x="44" y="118" width="5" height="112" rx="2.5" fill="url(#g)"/>
+<text x="68" y="156" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#0e2a26">Founder mode</text><text x="68" y="190" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#4c6b64">Co-founder &amp; COO of Tectonic — equal-split founding</text><text x="68" y="211" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#4c6b64">team, client-based AI products, no vanity metrics.</text><rect x="460" y="118" width="396" height="112" rx="14" fill="#ffffff" stroke="#cfe4de"/>
+<rect x="460" y="118" width="5" height="112" rx="2.5" fill="url(#g)"/>
+<text x="484" y="156" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#0e2a26">Community</text><text x="484" y="190" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#4c6b64">IT Coordinator, BGCTUB IT Club · Executive, BASIS</text><text x="484" y="211" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#4c6b64">Students Forum (BGCTUB chapter).</text><rect x="44" y="246" width="396" height="112" rx="14" fill="#ffffff" stroke="#cfe4de"/>
+<rect x="44" y="246" width="5" height="112" rx="2.5" fill="url(#g)"/>
+<text x="68" y="284" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#0e2a26">Security + AI</text><text x="68" y="318" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#4c6b64">Cybersecurity researcher and AI enthusiast. I audit</text><text x="68" y="339" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#4c6b64">my own systems like an attacker would.</text><rect x="460" y="246" width="396" height="112" rx="14" fill="#ffffff" stroke="#cfe4de"/>
+<rect x="460" y="246" width="5" height="112" rx="2.5" fill="url(#g)"/>
+<text x="484" y="284" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#0e2a26">Builder rule</text><text x="484" y="318" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#4c6b64">Real data only. Ship it, test it live, click every</text><text x="484" y="339" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#4c6b64">button — then call it done.</text></svg>
