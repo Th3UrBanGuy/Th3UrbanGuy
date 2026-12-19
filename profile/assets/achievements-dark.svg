@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="410" viewBox="0 0 900 410" role="img">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#35c4b5"><animate attributeName="stop-color" values="#35c4b5;#00d3d0;#32726c;#35c4b5" dur="8s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#00d3d0"><animate attributeName="stop-color" values="#00d3d0;#32726c;#35c4b5;#00d3d0" dur="8s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#35c4b5" stop-opacity=".16"/><stop offset="1" stop-color="#00d3d0" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="900" height="410" rx="18" fill="#0b1514"/>
+<rect x="1" y="1" width="898" height="408" rx="17" fill="none" stroke="#1e3a36"/>
+<circle cx="49" cy="47" r="5" fill="#35c4b5"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="64" y="52" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" letter-spacing="3" fill="#35c4b5">ACHIEVEMENTS</text>
+<text x="44" y="90" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8f4f1">Proof of work</text><line x1="120" y1="130" x2="120" y2="370" stroke="#1e3a36" stroke-width="2"/><circle cx="120" cy="143" r="6" fill="#0b1514" stroke="#35c4b5" stroke-width="2.5"><animate attributeName="r" values="6;8;6" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="100" y="148" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#35c4b5">2026</text>
+<text x="146" y="148" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#e8f4f1">MU AI Builders Hackathon — finalist (Team Tectonic)</text><circle cx="120" cy="195" r="6" fill="#0b1514" stroke="#35c4b5" stroke-width="2.5"><animate attributeName="r" values="6;8;6" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
+<text x="100" y="200" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#35c4b5">2025</text>
+<text x="146" y="200" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#e8f4f1">IT Fest — Double Runner-Up (Web Dev + CTF)</text><circle cx="120" cy="247" r="6" fill="#0b1514" stroke="#35c4b5" stroke-width="2.5"><animate attributeName="r" values="6;8;6" dur="3s" begin="1.0s" repeatCount="indefinite"/></circle>
+<text x="100" y="252" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#35c4b5">2025</text>
+<text x="146" y="252" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#e8f4f1">CUET CSE Fest Micro-Ops Hackathon — Team CODEX</text><circle cx="120" cy="299" r="6" fill="#0b1514" stroke="#35c4b5" stroke-width="2.5"><animate attributeName="r" values="6;8;6" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle>
+<text x="100" y="304" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#35c4b5">2025</text>
+<text x="146" y="304" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#e8f4f1">AI Career Roadmap Platform — Top 20 finalist</text><circle cx="120" cy="351" r="6" fill="#0b1514" stroke="#35c4b5" stroke-width="2.5"><animate attributeName="r" values="6;8;6" dur="3s" begin="2.0s" repeatCount="indefinite"/></circle>
+<text x="100" y="356" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#35c4b5">—</text>
+<text x="146" y="356" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#e8f4f1">Published research: appointment system design</text></svg>
