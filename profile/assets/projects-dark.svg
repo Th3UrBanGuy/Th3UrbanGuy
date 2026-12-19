@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="528" viewBox="0 0 900 528" role="img">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#35c4b5"><animate attributeName="stop-color" values="#35c4b5;#00d3d0;#32726c;#35c4b5" dur="8s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#00d3d0"><animate attributeName="stop-color" values="#00d3d0;#32726c;#35c4b5;#00d3d0" dur="8s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#35c4b5" stop-opacity=".16"/><stop offset="1" stop-color="#00d3d0" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="900" height="528" rx="18" fill="#0b1514"/>
+<rect x="1" y="1" width="898" height="526" rx="17" fill="none" stroke="#1e3a36"/>
+<circle cx="49" cy="47" r="5" fill="#35c4b5"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="64" y="52" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" letter-spacing="3" fill="#35c4b5">PROJECTS</text>
+<text x="44" y="90" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e8f4f1">Things that are live</text><rect x="44" y="116" width="812" height="116" rx="14" fill="#0f1f1d" stroke="#1e3a36"/>
+<circle cx="76" cy="152" r="6" fill="#2ecc71"><animate attributeName="opacity" values="1;.35;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="94" y="159" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8f4f1">Tectobox</text>
+<text x="824" y="159" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#35c4b5">box.tect0nic.com</text><text x="76" y="180" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9db8b2">AI unified inbox for Bangladeshi businesses — Messenger, Instagram, WhatsApp &amp; Telegram in one</text><text x="76" y="201" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9db8b2">place, with comments automation, credits, COD/courier and a human-like sales AI.</text>
+<text x="76" y="220" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#9db8b2">Go · React · Postgres · Redis · NATS</text><rect x="44" y="248" width="812" height="116" rx="14" fill="#0f1f1d" stroke="#1e3a36"/>
+<circle cx="76" cy="284" r="6" fill="#2ecc71"><animate attributeName="opacity" values="1;.35;1" dur="2s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text x="94" y="291" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8f4f1">EduCore — School OS</text>
+<text x="824" y="291" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#35c4b5">edu.kalandar.me</text><text x="76" y="312" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9db8b2">Complete school management: attendance, fees with claim-verify, waivers, library, per-role</text><text x="76" y="333" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9db8b2">dashboards a non-technical admin can actually use.</text>
+<text x="76" y="352" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#9db8b2">Node · Clay UI · Live audit 411/411</text><rect x="44" y="380" width="812" height="116" rx="14" fill="#0f1f1d" stroke="#1e3a36"/>
+<circle cx="76" cy="416" r="6" fill="#2ecc71"><animate attributeName="opacity" values="1;.35;1" dur="2s" begin="0.8s" repeatCount="indefinite"/></circle>
+<text x="94" y="423" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8f4f1">Banglish Threat Classifier</text>
+<text x="824" y="423" text-anchor="end" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#35c4b5">checker.kalandar.me</text><text x="76" y="444" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9db8b2">ML severity classifier (0–3) for Banglish/Chatgaiya threats — live checker, continuous learning</text><text x="76" y="465" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9db8b2">from real test words.</text>
+<text x="76" y="484" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#9db8b2">Python · scikit-learn · 0.837 acc</text></svg>
