@@ -1,15 +1,58 @@
-<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?color=8CBED6&width=380&height=28&lines=Hi👋+I'm+Alahi+Majnur+Osama..;Hands‑on+Tech+Explorer..;Cyber+Security+Enthusiast..;Student+at+BGC+Trust+University..;Jugadu+Technophile..;Nice+To+Meet+You+....&center=true" alt="typing intro"/> </p> <p align="left"> <img src="https://komarev.com/ghpvc/?username=Th3UrbanGuy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p> <img align="right" alt="Coding" width="400" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif"> <!-- Intro text -->
+<div align="center">
 
-🔭 I’m currently working on Urban POS.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/hero-light.svg">
+  <img alt="Alahi Majnur Osama — Co-founder & COO at Tectonic, AI product builder from Chattogram, Bangladesh" src="profile/assets/hero-dark.svg" width="900">
+</picture>
 
-My previous Works :– Urban Projects. it is a collection of web tools and applications including UranusX, HTML Encryption Tool, JSON to M3U Converter, Password Generator, IPTV Streamer App, Urban AI – ChatGPT Integration and more.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/now-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/now-light.svg">
+  <img alt="What I am building now: Tectobox, EduCore, Banglish threat classifier" src="profile/assets/now-dark.svg" width="900">
+</picture>
 
-🌱 I’m currently learning Networking, Cybersecurity and constantly exploring the latest tech trends.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/about-light.svg">
+  <img alt="About me" src="profile/assets/about-dark.svg" width="900">
+</picture>
 
-👨‍💻 You can find all of my projects in my Portfolio.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/numbers-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/numbers-light.svg">
+  <img alt="Verified numbers" src="profile/assets/numbers-dark.svg" width="900">
+</picture>
 
-💬 Ask me about cyber security threats, hacking techniques, and creative tech solutions.
+<a href="https://box.tect0nic.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/projects-light.svg">
+  <img alt="Live projects: Tectobox, EduCore School OS, Banglish Threat Classifier" src="profile/assets/projects-dark.svg" width="900">
+</picture>
+</a>
 
-📫 Contact me at osama@bgctub.ac.bd or alahimajnur@gmail.com.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/stack-light.svg">
+  <img alt="Stack and tools" src="profile/assets/stack-dark.svg" width="900">
+</picture>
 
-<h3 align="left">Connect with me:</h3> <p align="left"> <a href="https://twitter.com/alahimajnur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a> <a href="https://fb.com/alahimajnurosama.official" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a> <a href="https://instagram.com/alahimajnurosama.official/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a> <a href="https://www.youtube.com/c/bgcgeeks" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" /></a> </p> <h3 align="left">Languages and Tools:</h3> <p align="left"> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg" alt="Next.js" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40"/> </a> <a href="https://wordpress.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg" alt="WordPress" width="40" height="40"/> </a> </p> <p> <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Th3UrbanGuy&theme=react&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" /> <img align="center" src="https://github-readme-stats.vercel.app/api?username=Th3UrbanGuy&theme=react&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" /> <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Th3UrbanGuy&theme=react&hide_border=false" alt="GitHub Streak" /> </p> <div align="center"> <h2>🐍 My Contributions 🐍</h2> <br> <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg" /> <br/><br/><br/> </div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/achievements-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/achievements-light.svg">
+  <img alt="Achievements" src="profile/assets/achievements-dark.svg" width="900">
+</picture>
+
+<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Th3UrbanGuy&show_icons=true&hide_border=true&bg_color=0b1514&title_color=35c4b5&icon_color=35c4b5&text_color=e8f4f1" height="165">
+<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Th3UrbanGuy&layout=compact&hide_border=true&bg_color=0b1514&title_color=35c4b5&text_color=e8f4f1" height="165">
+
+<a href="https://amiosama.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/assets/links-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/assets/links-light.svg">
+  <img alt="Connect: portfolio amiosama.vercel.app, LinkedIn /in/alahimajnurosama, alahimajnur@gmail.com" src="profile/assets/links-dark.svg" width="900">
+</picture>
+</a>
+
+</div>
